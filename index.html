@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Fem Footy</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-bg"></div>
+
+    <header>
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-logo">FF</div>
+          <div>
+            <h1>FEM FOOTY</h1>
+            <p class="brand-subtitle">
+              watcher de fútbol femboy <span class="heart-pink">♥</span>
+            </p>
+          </div>
+        </div>
+        <div class="brand-right">
+          <span class="brand-pill">FUCK YOU ROJA DIRECTA <span class="heart-pink">♥</span></span>
+          <button id="themeToggle" class="theme-toggle-btn">LIGHT</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <p class="info">
+        Selecciona un deporte para ver partidos en vivo.
+      </p>
+
+      <section class="card card-fade">
+        <div class="filters-bar">
+          <div class="filter-group">
+            <label for="sportSelect">Deporte</label>
+<select id="sportSelect">
+  <option value="">Todos los deportes</option>
+</select>
+            </select>
+          </div>
+<label class="live-toggle" for="liveToggle">
+  <input type="checkbox" id="liveToggle" checked />
+  <span class="live-toggle-label">[ LIVE ONLY ]</span>
+</label>
+
+          <div class="load-wrapper">
+            <button id="loadMatchesBtn">REFRESH</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+  <label for="searchInput">Buscar</label>
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Nombre de equipo o partido..."
+  />
+</div>
+
+
+        <p class="status" id="statusText">
+          Esperando a que cargues partidos...
+        </p>
+
+        <div id="matchesContainer" class="matches-grid"></div>
+
+        <div class="player-section">
+          <h2 class="details-section-title">Player</h2>
+          <p class="player-meta">
+            Haz clic en un partido para cargar el stream en el reproductor.
+          </p>
+
+          <div class="details-columns">
+            <div>
+              <h3 class="details-section-title">Streams</h3>
+              <div id="streamsList" class="event-list">
+                <div class="event-item">
+                  <span class="event-detail">Sin partido seleccionado.</span>
+                  <span class="event-detail">—</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="details-section-title">Reproductor</h3>
+              <div class="streamed-player-area">
+                <div class="player-shell">
+                  <div class="player-bar">
+                    <div class="player-bar-left">
+                      <div class="player-dots">
+                        <span class="player-dot red"></span>
+                        <span class="player-dot yellow"></span>
+                        <span class="player-dot green"></span>
+                      </div>
+                      <span class="player-title-text"
+                        >fem-footy@live:~$ stream</span
+                      >
+                    </div>
+                    <span class="player-badge">/dev/fem-footy/player</span>
+                  </div>
+                  <iframe
+                    id="streamIframe"
+                    width="640"
+                    height="360"
+                    frameborder="0"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="easter-egg" id="easterEgg">
+      <img src="/assets/fem.webp" alt="easter egg" />
+    </div>
+
+    <!-- Sonido Easter Egg -->
+    <audio id="eggSound" preload="auto">
+      <source
+        src="assets/pikmin-gcn.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <!-- Sonido click UI general -->
+    <audio id="uiClickSound" preload="auto">
+      <source
+        src="assets/typewriter.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <footer>
+      fem footy • hecho por yix <span class="heart-pink">♥</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
